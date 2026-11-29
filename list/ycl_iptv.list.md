@@ -101,4 +101,4 @@
 | 95 | 少儿动画 | IPv4 直链 | <rtp://239.3.1.199:9000> |
 | 96 | 动画高清 | IPv4 直链 | <rtp://239.3.1.80:4120> |
 
-Updated at **Sat Nov 28 2026 23:22:06 GMT+0000 (Coordinated Universal Time)**
+Updated at **Sun Nov 29 2026 05:31:36 GMT+0000 (Coordinated Universal Time)**
