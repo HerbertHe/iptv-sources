@@ -358,4 +358,4 @@
 | 352 | 黑龙江卫 (1080p) | IPv4 直链 | <http://183.207.248.71/cntv/live1/HD-2500k-1080P-heilongjiangstv/HD-2500k-1080P-heilongjiangstv> |
 | 353 | Yanbian Cinese Comprehensive Channel [Not 24/7] | srs.iybtv.cn | <https://srs.iybtv.cn/video/YBTV11/index.m3u8> |
 
-Updated at **Mon Nov 30 2026 06:03:40 GMT+0000 (Coordinated Universal Time)**
+Updated at **Mon Nov 30 2026 20:47:22 GMT+0000 (Coordinated Universal Time)**
