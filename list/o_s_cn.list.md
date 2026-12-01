@@ -1,4 +1,4 @@
-# List for **iptv.org stream China**
+# List for **iptv.org stream China**(Rollback)
 
 > M3U: [o_s_cn.m3u](/o_s_cn.m3u), TXT: [o_s_cn.txt](/txt/o_s_cn.txt)
 
@@ -358,4 +358,4 @@
 | 352 | 黑龙江卫 (1080p) | IPv4 直链 | <http://183.207.248.71/cntv/live1/HD-2500k-1080P-heilongjiangstv/HD-2500k-1080P-heilongjiangstv> |
 | 353 | Yanbian Cinese Comprehensive Channel [Not 24/7] | srs.iybtv.cn | <https://srs.iybtv.cn/video/YBTV11/index.m3u8> |
 
-Updated at **Mon Nov 30 2026 20:47:22 GMT+0000 (Coordinated Universal Time)**
+Updated at **Tue Dec 01 2026 10:22:12 GMT+0000 (Coordinated Universal Time)**
