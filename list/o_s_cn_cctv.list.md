@@ -19,4 +19,4 @@
 | 13 | CCTV-Women's Fashion (1080p) | IPv4 直链 | <http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub> |
 | 14 | CCTV-World Geography (1080p) | IPv4 直链 | <http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub> |
 
-Updated at **Tue Dec 01 2026 10:22:13 GMT+0000 (Coordinated Universal Time)**
+Updated at **Wed Dec 02 2026 10:03:33 GMT+0000 (Coordinated Universal Time)**
