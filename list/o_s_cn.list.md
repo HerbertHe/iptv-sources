@@ -354,4 +354,4 @@
 | 348 | CND Film Discovery Channel | IPv4 直链 | <http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub> |
 | 349 | CCTV-4 America (576p) | cdnbarinas.tvzamora.com | <https://cdnbarinas.tvzamora.com/cctv/index.m3u8> |
 
-Updated at **Fri Dec 04 2026 08:51:26 GMT+0000 (Coordinated Universal Time)**
+Updated at **Fri Dec 04 2026 18:41:10 GMT+0000 (Coordinated Universal Time)**
