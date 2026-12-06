@@ -1,4 +1,4 @@
-# List for **iptv.org stream China**(Rollback)
+# List for **iptv.org stream China**
 
 > M3U: [o_s_cn.m3u](/o_s_cn.m3u), TXT: [o_s_cn.txt](/txt/o_s_cn.txt)
 
@@ -353,5 +353,6 @@
 | 347 | Yanbian Cinese Comprehensive Channel [Not 24/7] | srs.iybtv.cn | <https://srs.iybtv.cn/video/YBTV11/index.m3u8> |
 | 348 | CND Film Discovery Channel | IPv4 直链 | <http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub> |
 | 349 | CCTV-4 America (576p) | cdnbarinas.tvzamora.com | <https://cdnbarinas.tvzamora.com/cctv/index.m3u8> |
+| 350 | Xinjiang TV 5 | IPv4 直链 | <http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0> |
 
-Updated at **Sat Dec 05 2026 21:41:58 GMT+0000 (Coordinated Universal Time)**
+Updated at **Sun Dec 06 2026 02:57:39 GMT+0000 (Coordinated Universal Time)**
