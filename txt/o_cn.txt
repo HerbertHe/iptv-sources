@@ -113,6 +113,7 @@ Zhejiang_Economic_Channel,rtmp://splay-qukan.cztv.com/live/1792060094123056?auth
 
 Entertainment,#genre#
 CCTV-3_(720p),http://74.91.26.218:82/live/cctv3hd.m3u8
+Hunan_Entertainment_Channel,http://192.151.150.154/live/hnyl.m3u8
 Jiangsu_Variety_Channel_(576p)_[Not_24/7],http://183.207.248.71/gitv/live1/G_JSZY/G_JSZY
 Ningxia_Satellite_Channel_(576p),http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8
 
@@ -177,6 +178,9 @@ CCTV-17_HD_(1080p),http://74.91.26.218:82/live/cctv17hd.m3u8
 
 Classic,#genre#
 CCTV-Nostalgia_Theater_(1080p),http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
+
+Documentary;Education,#genre#
+CETV-3,http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 
 Weather,#genre#
 China_Weather_Channel_(576p)_[Not_24/7],http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8

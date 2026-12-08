@@ -1,4 +1,4 @@
-# List for **iptv.org stream China**(Rollback)
+# List for **iptv.org stream China**
 
 > M3U: [o_s_cn.m3u](/o_s_cn.m3u), TXT: [o_s_cn.txt](/txt/o_s_cn.txt)
 
@@ -354,5 +354,10 @@
 | 348 | CND Film Discovery Channel | IPv4 直链 | <http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub> |
 | 349 | CCTV-4 America (576p) | cdnbarinas.tvzamora.com | <https://cdnbarinas.tvzamora.com/cctv/index.m3u8> |
 | 350 | Xinjiang TV 5 | IPv4 直链 | <http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0> |
+| 351 | Xiamen Star TV China | ip1.xiaomidadi.cn:8004 | <http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8> |
+| 352 | Fujian Children's Channel | ip1.xiaomidadi.cn:8004 | <http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8> |
+| 353 | Fujian Straits TV | ip1.xiaomidadi.cn:8004 | <http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8> |
+| 354 | CETV-3 | IPv4 直链 | <http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub> |
+| 355 | Hunan Entertainment Channel | IPv4 直链 | <http://192.151.150.154/live/hnyl.m3u8> |
 
-Updated at **Tue Dec 08 2026 04:47:19 GMT+0000 (Coordinated Universal Time)**
+Updated at **Tue Dec 08 2026 17:38:34 GMT+0000 (Coordinated Universal Time)**
