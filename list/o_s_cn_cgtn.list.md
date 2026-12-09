@@ -1,4 +1,4 @@
-# List for **iptv.org stream China CGTN**
+# List for **iptv.org stream China CGTN**(Rollback)
 
 > M3U: [o_s_cn_cgtn.m3u](/o_s_cn_cgtn.m3u), TXT: [o_s_cn_cgtn.txt](/txt/o_s_cn_cgtn.txt)
 
@@ -17,4 +17,4 @@
 | 11 | Chine Merveille (1080p) | CCTV+ | <https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8> |
 | 12 | China en Vivo (1080p) | CCTV+ | <https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8> |
 
-Updated at **Tue Dec 08 2026 17:38:34 GMT+0000 (Coordinated Universal Time)**
+Updated at **Wed Dec 09 2026 03:11:06 GMT+0000 (Coordinated Universal Time)**
