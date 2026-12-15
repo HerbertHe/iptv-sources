@@ -1,4 +1,4 @@
-# List for **iptv.org stream China**
+# List for **iptv.org stream China**(Rollback)
 
 > M3U: [o_s_cn.m3u](/o_s_cn.m3u), TXT: [o_s_cn.txt](/txt/o_s_cn.txt)
 
@@ -360,4 +360,4 @@
 | 354 | CETV-3 | IPv4 直链 | <http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub> |
 | 355 | Hunan Entertainment Channel | IPv4 直链 | <http://192.151.150.154/live/hnyl.m3u8> |
 
-Updated at **Mon Dec 14 2026 06:02:00 GMT+0000 (Coordinated Universal Time)**
+Updated at **Tue Dec 15 2026 04:26:45 GMT+0000 (Coordinated Universal Time)**

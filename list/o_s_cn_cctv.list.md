@@ -1,4 +1,4 @@
-# List for **iptv.org stream China CCTV**(Rollback)
+# List for **iptv.org stream China CCTV**
 
 > M3U: [o_s_cn_cctv.m3u](/o_s_cn_cctv.m3u), TXT: [o_s_cn_cctv.txt](/txt/o_s_cn_cctv.txt)
 
@@ -19,4 +19,4 @@
 | 13 | CCTV-Women's Fashion (1080p) | IPv4 直链 | <http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub> |
 | 14 | CCTV-World Geography (1080p) | IPv4 直链 | <http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub> |
 
-Updated at **Mon Dec 14 2026 06:01:59 GMT+0000 (Coordinated Universal Time)**
+Updated at **Tue Dec 15 2026 04:26:45 GMT+0000 (Coordinated Universal Time)**
