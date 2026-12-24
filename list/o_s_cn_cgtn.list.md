@@ -17,4 +17,4 @@
 | 11 | Chine Merveille (1080p) | CCTV+ | <https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8> |
 | 12 | China en Vivo (1080p) | CCTV+ | <https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8> |
 
-Updated at **Thu Dec 24 2026 04:50:27 GMT+0000 (Coordinated Universal Time)**
+Updated at **Thu Dec 24 2026 13:12:51 GMT+0000 (Coordinated Universal Time)**
