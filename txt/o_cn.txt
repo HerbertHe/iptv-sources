@@ -12,8 +12,7 @@ CCTV-Culture_of_Quality_SD_(1080p),http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u
 CHC_Home_Theater_(1080p),http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8
 Documentary_Humanities_Channel_(1080p),http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8
 Dunhuang_TV_(1080p),http://117.156.28.119/270000001111/1110000028/index.m3u8
-Fujian_Straits_TV,http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
-Guangdong_Satellite_TV,https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
+Guangdong_Satellite_TV_[Not_24/7],https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
 High_Channel_TV_(1080p),http://117.156.28.119/270000001111/1110000146/index.m3u8
 Hunan_TV_(2160p),http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 Jiangsu_Satellite_TV_(1080p),http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8
@@ -33,7 +32,6 @@ Xiamen_Star_TV_China,http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u
 Xinjiang_TV_1,https://klmysjtzb.rcsxzx.com/hls/klmy2.m3u8
 Xinjiang_TV_2,http://110.153.180.106:55555/out_3/index.m3u8
 Xinjiang_TV_3,http://110.153.180.106:55555/out_2/index.m3u8
-Xinjiang_TV_5,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 Xinjiang_TV_8,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
 Xizang_TV_Chinese,https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 Xizang_TV_Tibetan,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
@@ -48,11 +46,12 @@ CCTV+_1_(600p)_[Not_24/7],https://cd-live-stream.news.cctvplus.com/live/smil:CHA
 CCTV+_2_(600p)_[Not_24/7],https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 CCTV-13_(720p),http://74.91.26.218:82/live/cctv13hd.m3u8
 CCTV-13_HD_(1080p),http://go.bkpcp.top/mg/cctv13
+Changsha_News_Channel,https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
 Chifeng_Comprehensive_News_Chanel,http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
 Chuxiong_News_Channel_[Not_24/7],http://hwapi.yntv.net/ew265l/848y54.m3u8
 Chuzhou_News_Channel_(1080p),http://live.cztv.cc:85/live/xwpd.m3u8
 Dongguan_Comprehensive_News_Channel,http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
-Harbin_Comprehensive_News_Channel,https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
+Harbin_Comprehensive_News_Channel,http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
 Hebi_News_Channel_(480p)_[Not_24/7],http://pili-live-hls.hebitv.com/hebi/hebi.m3u8
 Hunan_News_Channel,http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8
 Jingmen_Comprehensive_News_Channel,https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
@@ -66,7 +65,7 @@ Tonghua_TV_(1080p),http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa444215
 General,#genre#
 Baicheng_TV,https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 Beijing_Satellite_TV_[Not_24/7],http://ivi.bupt.edu.cn/hls/btv1.m3u8
-Beijing_Satellite_TV_HD_(1080p),http://go.bkpcp.top/mg/bjws
+Beijing_Satellite_TV_HD_(2160p),http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR
 CCTV-1_(720p),http://74.91.26.218:82/live/cctv1hd.m3u8
 CCTV-1_HD_(1080p),http://69.30.245.50/live/cctv1.m3u8
 CCTV-4K_HD_(1080p),http://198.204.240.250:82/live/cctv4k.m3u8
@@ -74,9 +73,10 @@ Chaozhou_Public_Channel,http://113.64.146.48:1688/hls/4/index.m3u8
 Chuzhou_Public_Channel_(400p),http://live.cztv.cc:85/live/ggpd.m3u8
 Dragon_TV_International,https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8
 Fujian_Comprehensive_Channel,http://120.39.52.202:5140/福建综合
+Fujian_Straits_TV,http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 Guangzhou_TV,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
-Guizhou_TV_(576p),http://183.207.248.71/gitv/live1/G_GUIZHOU/G_GUIZHOU
-Hebei_TV_(2160p),https://event.pull.hebtv.com/live/live101.m3u8
+Guizhou_TV_(2160p),https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
+Hebei_TV_(540p),https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
 Heilongjiang_TV_(1080p),http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8
 Hezheng_TV,http://117.156.28.119/270000001111/1110000149/index.m3u8
 Hunan_Economy_Channel,https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
@@ -98,7 +98,7 @@ Yichang_Sanxia_General_Channel,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 Yunnan_Satellite_TV_(1080p),https://hwapi.yunshicloud.com/8xughf/e0bx15.m3u8
 
 Kids,#genre#
-BRTV_Kaku_Childrens_Channel,http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
+BRTV_Kaku_Childrens_Channel_(1080p),http://221.120.140.115:8000/play/a01f
 CCTV-14_HD_(1080p),http://74.91.26.218:82/live/cctv14hd.m3u8
 Fujian_Children's_Channel,http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 Shandong_TV_Children's_Channel_(406p),http://livealone302.iqilu.com/iqilu/sepd.m3u8
@@ -133,7 +133,7 @@ CCTV-Storm_Theater_(1080p),http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=t
 CCTV-The_First_Theater_(1080p),http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
 CHC_Action_(1080p),http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
 CND_Film_Middle_School_Channel,http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
-Harbin_Movie_Channel,https://stream.hrbtv.net/yspd/playlist.m3u8
+Harbin_Movie_Channel,http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 HomePlus,https://homeplushls.wns.live/hls/stream.m3u8
 Jiangsu_Movie_Channel_(576p),http://223.110.243.134/PLTV/4/224/3221225937/index.m3u8
 Jiangxi_Movie_Channel,https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8
@@ -168,6 +168,7 @@ Lifestyle,#genre#
 CCTV-12_(720p),http://74.91.26.218:82/live/cctv12hd.m3u8
 CCTV-Health_(1080p),http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub
 CCTV-Women's_Fashion_SD_(1080p),http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
+Harbin_Lifestyle_Channel,http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8
 Hunan_Womens_Channel,http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_349.m3u8
 Jilin_City_Channel,https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8
 Jilin_Lifestyle_Channel,https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8
@@ -200,7 +201,7 @@ General;Travel,#genre#
 Guangxi_Variety_&_Travel_Channel,http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
 
 Legislative,#genre#
-Hunan_Politics_&_Law_Channel,http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8
+Hunan_Politics_&_Law_Channel,https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA
 
 Education;Lifestyle;Science,#genre#
 Jilin_Rural_Channel,https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8
