@@ -25,6 +25,7 @@ jobs:
         run: npm install yarn -g
       - run: yarn install
       - run: yarn build
+      - run: node --test tests/*.test.mjs
       - run: yarn m3u
       - run: yarn matrix
 

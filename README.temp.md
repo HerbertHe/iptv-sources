@@ -14,7 +14,7 @@ Sources are from:
 - [YanG-1989/m3u](https://github.com/YanG-1989/m3u)
 - [fanmingming/live](https://github.com/fanmingming/live)
 - [qwerttvv/Beijing-IPTV](https://github.com/qwerttvv/Beijing-IPTV)
-- [joevess/IPTV](https://github.com/joevess/IPTV)
+- [FreeTV 视界通](https://github.com/wangjiayun110-art/iptv-web)
 - [cymz6/AutoIPTV-Hotel](https://github.com/cymz6/AutoIPTV-Hotel)
 
 EPG Sources are from:
@@ -29,6 +29,8 @@ You can also use the services provided by Mirror Sites Matrix! See <https://m3u.
 
 <!-- matrix_here -->
 ## Channel
+
+`isRollback`: `-` = fetched from upstream (direct or configured proxy); ✅ = restored from a previous published copy; `update failed` = neither upstream nor rollback returned valid data.
 
 | channel | url | list | count | isRollback |
 | ------- | --- | ---- | ----- | ---------- |

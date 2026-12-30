@@ -18,7 +18,7 @@ Sources are from:
 - [YanG-1989/m3u](https://github.com/YanG-1989/m3u)
 - [fanmingming/live](https://github.com/fanmingming/live)
 - [qwerttvv/Beijing-IPTV](https://github.com/qwerttvv/Beijing-IPTV)
-- [joevess/IPTV](https://github.com/joevess/IPTV)
+- [FreeTV 视界通](https://github.com/wangjiayun110-art/iptv-web)
 - [cymz6/AutoIPTV-Hotel](https://github.com/cymz6/AutoIPTV-Hotel)
 
 EPG Sources are from:
@@ -41,10 +41,11 @@ See <https://m3u.ibert.me> to get more.
 # add custom rollback urls, default is empty
 # ROLLBACK_URLS=https://xxxx.xxx.com
 
-# close source proxy, default is false
+# disable GitHub raw proxy fallback, default is false
+# GitHub raw is tried directly first unless a custom proxy is configured
 # CLOSE_SOURCE_PROXY=true
 
-# add custom github raw source proxy url
+# set a preferred custom GitHub raw proxy (direct is still tried if it fails)
 # The custom proxy service you configured MUST supports the request urls, like `${CUSTOM_GITHUB_RAW_SOURCE_PROXY_URL}/https://raw.githubusercontent.com/xxx/xxx`
 # If you want to deploy the ghproxy by yourself, see https://github.com/hunshcn/gh-proxy
 # CUSTOM_GITHUB_RAW_SOURCE_PROXY_URL=https://ghp.ci/

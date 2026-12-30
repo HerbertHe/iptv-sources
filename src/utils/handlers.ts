@@ -57,11 +57,13 @@ export const get_rollback_urls = () => {
 
 export const get_github_raw_proxy_url = () => {
     const custom = process.env.CUSTOM_GITHUB_RAW_SOURCE_PROXY_URL
-    return !!custom ? custom : `https://ghfast.top`
+    return custom?.trim() || `https://ghfast.top`
 }
 
 export const replace_github_raw_proxy_url = (s: string) => {
-    const proxy_url = get_github_raw_proxy_url()
+    const custom = process.env.CUSTOM_GITHUB_RAW_SOURCE_PROXY_URL?.trim()
+    if (process.env.CLOSE_SOURCE_PROXY?.trim() === "true" || !custom) return s
+    const proxy_url = custom.replace(/\/+$/, "")
     return s.replace(
         /tvg\-logo="https:\/\/raw\.githubusercontent\.com\//g,
         `tvg-logo="${proxy_url}/https://raw.githubusercontent.com/`

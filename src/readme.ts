@@ -74,44 +74,26 @@ export const updateReadme = (
     const readme_temp_p = path.join(path.resolve(), "README.temp.md")
     const readme = fs.readFileSync(readme_temp_p, "utf8").toString()
 
+    const statusLabel = (status: string | undefined) =>
+        status === "rollback" ? "✅" : status === "normal" ? "-" : "update failed"
+
     const after = readme
         .replace(
             "<!-- channels_here -->",
-            `${sources
-                ?.map(
-                    (s, idx) =>
-                        `| ${s.name} | [${s.f_name}.m3u](/${
-                            s.f_name
-                        }.m3u) <br> [${s.f_name}.txt](/txt/${
-                            s.f_name
-                        }.txt) | [List for ${s.name}](/list/${
-                            s.f_name
-                        }.list) | ${
-                            sources_res?.[idx]?.[1] === undefined
-                                ? "update failed"
-                                : sources_res[idx][1]
-                        } | ${
-                            sources_res?.[idx]?.[0] === "rollback" ? "✅" : "-"
-                        } |`
-                )
-                .join("\n")}`
+            sources.map((s, idx) => {
+                const [status, count] = sources_res[idx] ?? []
+                if (count === undefined) return `| ${s.name} | - | - | update failed | update failed |`
+                return `| ${s.name} | [${s.f_name}.m3u](/${s.f_name}.m3u) <br> [${s.f_name}.txt](/txt/${s.f_name}.txt) | [List for ${s.name}](/list/${s.f_name}.list) | ${count} | ${statusLabel(status)} |`
+            }).join("\n")
         )
         .replace(
             "<!-- epgs_here -->",
-            `${epgs
-                ?.map(
-                    (e, idx) =>
-                        `| ${e.name} | [${e.f_name}.xml](/epg/${
-                            e.f_name
-                        }.xml) | ${
-                            !!epgs_res?.[idx]?.[0]
-                                ? epgs_res?.[idx]?.[0] === "rollback"
-                                    ? "✅"
-                                    : "-"
-                                : "update failed"
-                        } |`
-                )
-                .join("\n")}\n\nUpdated at **${new Date()}**`
+            `${epgs.map((e, idx) => {
+                const status = epgs_res[idx]?.[0]
+                const link = status === "normal" || status === "rollback"
+                    ? `[${e.f_name}.xml](/epg/${e.f_name}.xml)` : "-"
+                return `| ${e.name} | ${link} | ${statusLabel(status)} |`
+            }).join("\n")}\n\nUpdated at **${new Date()}**`
         )
 
     if (!fs.existsSync(path.join(path.resolve(), "m3u"))) {

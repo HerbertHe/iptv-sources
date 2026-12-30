@@ -1,6 +1,6 @@
 {
   "name": "iptv-sources",
-  "version": "1.6.6",
+  "version": "1.6.7",
   "main": "index.js",
   "repository": "git@github.com:HerbertHe/iptv-sources.git",
   "author": "HerbertHe <Herbert.He0229@gmail.com>",
@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "cross-env NODE_ENV=development tsup --watch",
     "build": "tsup",
+    "test": "yarn build && node --test tests/*.test.mjs",
     "m3u": "node ./dist/index.js",
     "serve": "node ./dist/serve.js",
     "serve:dev": "nodemon ./dist/serve.js",

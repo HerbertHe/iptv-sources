@@ -1,93 +1,38 @@
 import { hrtime } from "process"
 
-import { ISource } from "./sources"
+import type { ISource } from "./sources"
 import { get_rollback_urls } from "./utils"
-import { TEPGSource } from "./epgs/utils"
+import type { TEPGSource } from "./epgs/utils"
+import { fetchSource, validSourceContent } from "./fetch"
+
+const rollbackUrls = (file: string, idx: number) =>
+    get_rollback_urls().slice(idx).filter(Boolean).map(url => `${url.replace(/\/+$/, "")}/${file}`)
 
 export const updateByRollback = async (
     sr: ISource,
     sr_filter: ISource["filter"],
     idx: number = 0
 ): Promise<[string, number] | undefined> => {
-    const rollback_urls = get_rollback_urls()
-    try {
+    for (const url of rollbackUrls(`${sr.f_name}.m3u`, idx)) {
         const now = hrtime.bigint()
-        const res = await fetch(`${rollback_urls[idx]}/${sr.f_name}.m3u`)
-        if (res.ok) {
-            console.log(
-                `Fetch m3u from ${sr.name} with ROLLBACK from ${
-                    rollback_urls[idx]
-                } finished, cost ${
-                    (parseInt(hrtime.bigint().toString()) -
-                        parseInt(now.toString())) /
-                    10e6
-                } ms`
-            )
-            const text = await res.text()
-            return sr_filter(text as string, "rollback")
+        const text = await fetchSource(sr, [url])
+        if (!text) continue
+        try {
+            const result = sr_filter(text, "rollback")
+            if (result[1] > 0 && validSourceContent(sr, result[0])) {
+                console.log(`Fetch m3u from ${sr.name} with ROLLBACK from ${url}, cost ${Number(hrtime.bigint() - now) / 1e6} ms`)
+                return result
+            }
+            console.warn(`[WARNING] ${sr.name}: rollback produced an empty/invalid list`)
+        } catch (err) {
+            console.warn(`[WARNING] ${sr.name}: cannot parse rollback (${String(err)})`)
         }
-
-        console.log(
-            `Fetch m3u Rollback from ${rollback_urls[idx]} FAILED, try next...`
-        )
-        if (++idx < rollback_urls.length) {
-            return updateByRollback(sr, sr_filter, idx)
-        }
-
-        console.log(`All failed, give up ${sr.name}!`)
-        return undefined
-    } catch (e) {
-        console.log(
-            `Fetch m3u Rollback from ${rollback_urls[idx]} FAILED, try next...`
-        )
-        if (++idx < rollback_urls.length) {
-            return updateByRollback(sr, sr_filter, idx)
-        }
-
-        console.log(`All failed, give up ${sr.name}!`)
-        return undefined
     }
+    return undefined
 }
 
 export const updateEPGByRollback = async (
     sr: TEPGSource,
     idx: number = 0
-): Promise<string | undefined> => {
-    const rollback_urls = get_rollback_urls()
-    try {
-        const now = hrtime.bigint()
-        const res = await fetch(`${rollback_urls[idx]}/epg/${sr.f_name}.xml`)
-        if (res.ok) {
-            console.log(
-                `Fetch EPG from ${sr.name} with ROLLBACK from ${
-                    rollback_urls[idx]
-                } finished, cost ${
-                    (parseInt(hrtime.bigint().toString()) -
-                        parseInt(now.toString())) /
-                    10e6
-                } ms`
-            )
-            return await res.text()
-        }
-
-        console.log(
-            `Fetch EPG Rollback from ${rollback_urls[idx]} FAILED, try next...`
-        )
-        if (++idx < rollback_urls.length) {
-            return updateEPGByRollback(sr, idx)
-        }
-
-        console.log(`All failed, give up ${sr.name}!`)
-        return undefined
-    } catch (e) {
-        console.log(
-            `Fetch EPG Rollback from ${rollback_urls[idx]} FAILED, try next...`
-        )
-        if (++idx < rollback_urls.length) {
-            return updateEPGByRollback(sr, idx)
-        }
-
-        console.log(`All failed, give up ${sr.name}!`)
-        return undefined
-    }
-}
+): Promise<string | undefined> =>
+    fetchSource(sr, rollbackUrls(`epg/${sr.f_name}.xml`, idx))

@@ -2,19 +2,15 @@ import fs from "fs"
 import path from "path"
 import { hrtime } from "process"
 
-import { with_github_raw_url_proxy } from "./sources"
+import { fetchSource, sourceUrls } from "./fetch"
 import { m3u2txt } from "./utils"
 import type { ISource } from "./sources"
 import type { TEPGSource } from "./epgs/utils"
 
-export const getContent = async (src: ISource | TEPGSource) => {
+export const getContent = async (src: ISource | TEPGSource): Promise<[boolean, string | undefined, bigint]> => {
     const now = hrtime.bigint()
-    const url = /^https:\/\/raw.githubusercontent.com\//.test(src.url)
-        ? with_github_raw_url_proxy(src.url)
-        : src.url
-
-    const res = await fetch(url)
-    return [res.ok, await res.text(), now]
+    const text = await fetchSource(src, sourceUrls(src.url))
+    return [text !== undefined, text, now]
 }
 
 export const writeM3u = (name: string, m3u: string) => {
@@ -65,6 +61,7 @@ export const writeM3uToTxt = (name: string, f_name: string, m3u: string) => {
 export const mergeTxts = () => {
     const txts_p = path.resolve("m3u", "txt")
 
+    fs.mkdirSync(txts_p, { recursive: true })
     const files = fs.readdirSync(txts_p)
 
     const txts = files
@@ -77,6 +74,7 @@ export const mergeTxts = () => {
 export const mergeSources = () => {
     const sources_p = path.resolve("m3u", "sources")
 
+    fs.mkdirSync(sources_p, { recursive: true })
     const files = fs.readdirSync(sources_p)
 
     const res = {

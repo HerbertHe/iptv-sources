@@ -33,22 +33,23 @@ export interface IChannelsResult {
 export const updateChannelsJson = (
     sources: TChannelsSources,
     sources_res: Array<[string, number | undefined]>,
-    epgs: TChannelEpgs
+    epgs: TChannelEpgs,
+    epgs_res?: Array<[string | undefined]>
 ) => {
     const json_p = path.resolve("m3u", "channels.json")
     const url = get_custom_url()
 
     const result: IChannelsResult = {
         builderVersion: 1,
-        channels: sources?.map((source, idx) => ({
+        channels: sources?.flatMap((source, idx) => sources_res?.[idx]?.[1] === undefined ? [] : [{
             name: source.name,
             m3u: `${url}/${source.f_name}.m3u`,
             count: sources_res?.[idx]?.[1],
-        })),
-        epgs: epgs?.map((epg) => ({
+        }]),
+        epgs: epgs?.flatMap((epg, idx) => epgs_res && !["normal", "rollback"].includes(epgs_res[idx]?.[0] ?? "") ? [] : [{
             name: epg.name,
             epg: `${url}/epg/${epg.f_name}.xml`,
-        })),
+        }]),
         updated_at: new Date().getTime(),
     }
 
