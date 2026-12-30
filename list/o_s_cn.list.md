@@ -362,5 +362,9 @@
 | 356 | 黑龙江卫 (1080p) | IPv4 直链 | <http://183.207.248.71/cntv/live1/HD-2500k-1080P-heilongjiangstv/HD-2500k-1080P-heilongjiangstv> |
 | 357 | Harbin Lifestyle Channel | livenew.bingchengxinwen.cn | <http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8> |
 | 358 | Beijing Satellite TV HD (2160p) | IPv4 直链 | <http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR> |
+| 359 | Chaozhou Comprehensive Channel | IPv4 直链 | <http://27.41.251.17:1080/hls/503/index.m3u8> |
+| 360 | CHC Home Theater | IPv4 直链 | <http://27.41.251.17:1080/hls/525/index.m3u8> |
+| 361 | CHC Action | IPv4 直链 | <http://27.41.251.17:1080/hls/523/index.m3u8> |
+| 362 | Global Travel Channel | IPv4 直链 | <http://120.76.248.139/live/bfgd/4200000147.m3u8> |
 
-Updated at **Wed Dec 30 2026 05:48:33 GMT+0000 (Coordinated Universal Time)**
+Updated at **Wed Dec 30 2026 13:39:00 GMT+0000 (Coordinated Universal Time)**
