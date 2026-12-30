@@ -16935,6 +16935,12 @@
 	<programme channel="咪咕综合体育" start="20261230122000 +0800" stop="20261230130500 +0800">
 		<title lang="zh">英超精华-26/27赛季英超第12轮</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261230130500 +0800" stop="20261230131000 +0800">
+		<title lang="zh">频道宣传</title>
+	</programme>
+	<programme channel="咪咕综合体育" start="20261230131000 +0800" stop="20261230145000 +0800">
+		<title lang="zh">足球世界-26/27赛季 西班牙国王杯 1/16决赛 萨拉戈萨-巴塞罗那</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -56700,6 +56706,12 @@
 	<programme channel="newtv超级综艺" start="20261230110700 +0800" stop="20261230124400 +0800">
 		<title lang="zh">笑有新生</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261230124400 +0800" stop="20261230133400 +0800">
+		<title lang="zh">远山之约</title>
+	</programme>
+	<programme channel="newtv超级综艺" start="20261230133400 +0800" stop="20261230145100 +0800">
+		<title lang="zh">越战越勇</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -56742,6 +56754,9 @@
 	<programme channel="newtv超级体育" start="20261230123000 +0800" stop="20261230124500 +0800">
 		<title lang="zh">体坛快讯</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261230124500 +0800" stop="20261230140500 +0800">
+		<title lang="zh">2026/2027赛季美国职业篮球联赛-常规赛(火箭-湖人)</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -56765,6 +56780,9 @@
 	</programme>
 	<programme channel="newtv超级电影" start="20261230111700 +0800" stop="20261230124700 +0800">
 		<title lang="zh">坦克战</title>
+	</programme>
+	<programme channel="newtv超级电影" start="20261230124700 +0800" stop="20261230141400 +0800">
+		<title lang="zh">九十二任务</title>
 	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
@@ -56816,6 +56834,12 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261230114600 +0800" stop="20261230123200 +0800">
 		<title lang="zh">12_爱情有烟火</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261230123200 +0800" stop="20261230131800 +0800">
+		<title lang="zh">13_爱情有烟火</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261230131800 +0800" stop="20261230140300 +0800">
+		<title lang="zh">12_亲爱的，你在哪里</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -57422,6 +57446,9 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261230121600 +0800" stop="20261230130100 +0800">
 		<title lang="zh">德国进口戴维森NOSpro45000复合粉-渠道（右）</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261230130100 +0800" stop="20261230134500 +0800">
+		<title lang="zh">34_烽烟尽处（4K）</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
