@@ -367,4 +367,4 @@
 | 361 | CHC Action | IPv4 直链 | <http://27.41.251.17:1080/hls/523/index.m3u8> |
 | 362 | Global Travel Channel | IPv4 直链 | <http://120.76.248.139/live/bfgd/4200000147.m3u8> |
 
-Updated at **Thu Dec 31 2026 02:07:37 GMT+0000 (Coordinated Universal Time)**
+Updated at **Thu Dec 31 2026 11:54:58 GMT+0000 (Coordinated Universal Time)**
