@@ -238,4 +238,4 @@
 | 232 | 南宁文旅 | 老友网 | <https://hls.nntv.cn/nnlive/WLSH_24.m3u8> |
 | 233 | 文旅纪录 | 南京广播电视台 | <https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8> |
 
-Updated at **Fri Jan 01 2027 09:16:54 GMT+0000 (Coordinated Universal Time)**
+Updated at **Fri Jan 01 2027 17:55:42 GMT+0000 (Coordinated Universal Time)**
